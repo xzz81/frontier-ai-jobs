@@ -1,0 +1,234 @@
+{
+ "talent": [
+  {
+   "name": "Top Seed",
+   "company": "字节跳动",
+   "note": "大模型顶尖人才计划，研究型岗位",
+   "url": "https://jobs.bytedance.com/campus/position?keywords=Top%20Seed"
+  },
+  {
+   "name": "青云计划",
+   "company": "腾讯",
+   "note": "顶尖技术人才专项，含混元 / Robotics X 课题",
+   "url": "https://join.qq.com/"
+  },
+  {
+   "name": "北斗计划",
+   "company": "美团",
+   "note": "基座大模型 / 具身方向顶尖校招与实习",
+   "url": "https://zhaopin.meituan.com/web/campus"
+  },
+  {
+   "name": "REDstar",
+   "company": "小红书",
+   "note": "Dots 基座与社区 AI 顶尖实习生",
+   "url": "https://job.xiaohongshu.com/campus/position"
+  },
+  {
+   "name": "阿里星",
+   "company": "阿里巴巴",
+   "note": "通义等团队顶尖校招专项",
+   "url": "https://talent.alibaba.com/campus/home"
+  },
+  {
+   "name": "天才少年",
+   "company": "华为",
+   "note": "全球顶尖人才计划",
+   "url": "https://career.huawei.com/reccampportal/portal5/topminds.html"
+  },
+  {
+   "name": "优才计划",
+   "company": "智元机器人",
+   "note": "具身 Agent / 真机强化学习等校招正式岗",
+   "url": "https://agirobot.jobs.feishu.cn/campusrecruitment"
+  },
+  {
+   "name": "TARS-STAR",
+   "company": "它石智航",
+   "note": "具身基座模型 / 机器人全栈系统，含按成果申请通道",
+   "url": "https://tarsrobot.jobs.feishu.cn/021343/?keywords=TARS-STAR"
+  },
+  {
+   "name": "Mstar",
+   "company": "Momenta",
+   "note": "世界模型 / 端到端 / RL 规控",
+   "url": "https://momenta.jobs.feishu.cn/campus"
+  },
+  {
+   "name": "具身领航者计划",
+   "company": "银河通用",
+   "note": "具身大模型与合成数据方向",
+   "url": "https://jobs.feishu.cn/galbot"
+  },
+  {
+   "name": "Top Talent",
+   "company": "MiniMax",
+   "note": "不限毕业时间与学历",
+   "url": "https://minimax.cn/careers"
+  },
+  {
+   "name": "Wild Card",
+   "company": "月之暗面",
+   "note": "全球招募通道",
+   "url": "https://www.kimi.com/news/kimi-global-hiring"
+  }
+ ],
+ "direct": [
+  {
+   "name": "DeepSeek",
+   "channel": "basemodel",
+   "note": "Moka 官网，需浏览器打开",
+   "url": "https://app.mokahr.com/social-recruitment/high-flyer/140576"
+  },
+  {
+   "name": "通义 Qwen / 阿里",
+   "channel": "basemodel",
+   "note": "阿里官方招聘",
+   "url": "https://talent.alibaba.com/campus/home"
+  },
+  {
+   "name": "月之暗面 Kimi",
+   "channel": "basemodel",
+   "note": "Moka 官网",
+   "url": "https://app.mokahr.com/campus-recruitment/moonshot/148507"
+  },
+  {
+   "name": "智谱 GLM",
+   "channel": "basemodel",
+   "note": "官方招聘页",
+   "url": "https://www.zhipuai.cn/join"
+  },
+  {
+   "name": "阶跃星辰",
+   "channel": "basemodel",
+   "note": "Moka 官网",
+   "url": "https://app.mokahr.com/campus-recruitment/step/141903"
+  },
+  {
+   "name": "蚂蚁百灵",
+   "channel": "basemodel",
+   "note": "蚂蚁官方招聘",
+   "url": "https://talent.antgroup.com/campus"
+  },
+  {
+   "name": "小米 MiMo",
+   "channel": "basemodel",
+   "note": "小米官方招聘",
+   "url": "https://hr.xiaomi.com/campus"
+  },
+  {
+   "name": "上海人工智能实验室",
+   "channel": "basemodel",
+   "note": "InternLM / InternRobotics",
+   "url": "https://www.shlab.org.cn/joinus"
+  },
+  {
+   "name": "银河通用 Galbot",
+   "channel": "embodied",
+   "note": "飞书招聘",
+   "url": "https://jobs.feishu.cn/galbot"
+  },
+  {
+   "name": "星动纪元",
+   "channel": "embodied",
+   "note": "官网",
+   "url": "https://www.robotera.com/"
+  },
+  {
+   "name": "逐际动力 LimX",
+   "channel": "embodied",
+   "note": "官网招聘",
+   "url": "https://www.limxdynamics.com/zh/careers"
+  },
+  {
+   "name": "自变量机器人",
+   "channel": "embodied",
+   "note": "官网",
+   "url": "https://www.x2robot.com/"
+  },
+  {
+   "name": "博世中央研究院",
+   "channel": "embodied",
+   "note": "SmartRecruiters，上海具身与机器人基座方向",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup"
+  },
+  {
+   "name": "傅利叶",
+   "channel": "embodied",
+   "note": "官网招聘",
+   "url": "https://www.fftai.cn/"
+  }
+ ],
+ "overseas": [
+  {
+   "name": "OpenAI",
+   "kind": "Foundation models",
+   "url": "https://openai.com/careers/search"
+  },
+  {
+   "name": "Anthropic",
+   "kind": "Foundation models",
+   "url": "https://www.anthropic.com/careers"
+  },
+  {
+   "name": "Google DeepMind",
+   "kind": "Foundation models · Robotics",
+   "url": "https://deepmind.google/about/careers/"
+  },
+  {
+   "name": "Meta Superintelligence / FAIR",
+   "kind": "Foundation models",
+   "url": "https://www.metacareers.com/jobs"
+  },
+  {
+   "name": "xAI",
+   "kind": "Foundation models",
+   "url": "https://x.ai/careers"
+  },
+  {
+   "name": "Mistral AI",
+   "kind": "Foundation models",
+   "url": "https://mistral.ai/careers"
+  },
+  {
+   "name": "Thinking Machines Lab",
+   "kind": "Foundation models",
+   "url": "https://thinkingmachines.ai/"
+  },
+  {
+   "name": "NVIDIA Research",
+   "kind": "AI Infra · Robotics",
+   "url": "https://www.nvidia.com/en-us/about-nvidia/careers/"
+  },
+  {
+   "name": "Physical Intelligence",
+   "kind": "Embodied foundation models",
+   "url": "https://www.physicalintelligence.company/join-us"
+  },
+  {
+   "name": "Skild AI",
+   "kind": "Embodied foundation models",
+   "url": "https://www.skild.ai/careers"
+  },
+  {
+   "name": "Figure",
+   "kind": "Humanoid robots",
+   "url": "https://www.figure.ai/careers"
+  },
+  {
+   "name": "1X",
+   "kind": "Humanoid robots",
+   "url": "https://www.1x.tech/careers"
+  },
+  {
+   "name": "Tesla Optimus",
+   "kind": "Humanoid robots",
+   "url": "https://www.tesla.com/careers/search/?department=tesla-ai"
+  },
+  {
+   "name": "Boston Dynamics",
+   "kind": "Robotics",
+   "url": "https://bostondynamics.com/careers/"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>frontier-ai-jobs · 前沿 AI 岗位雷达</title>
+<meta name="description" content="基模 · 具身 · AI Agent · 顶尖人才专项。每天更新 40+ 家公司官网在招岗位，不收简历，一键直达官方投递页。">
+<meta property="og:title" content="frontier-ai-jobs · 前沿 AI 岗位雷达">
+<meta property="og:description" content="基模 · 具身 · AI Agent · 顶尖人才专项，每天官网直采，一键直达投递。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07080a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307080a'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23c6f432' stroke-opacity='.35'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23c6f432' stroke-opacity='.55'/%3E%3Cpath d='M16 16 L24 9' stroke='%23c6f432' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='21' cy='20' r='2' fill='%23c6f432'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="frontier-ai-jobs">
+    <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-opacity=".3"/><circle cx="16" cy="16" r="7" fill="none" stroke="currentColor" stroke-opacity=".5"/><path d="M16 16 L26 8" stroke="var(--lime)" stroke-width="2.2" stroke-linecap="round"/><circle cx="22" cy="21" r="2.2" fill="var(--lime)"/></svg>
+    <span>frontier-ai-jobs</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#board">岗位</a>
+    <a href="#talent">顶尖专项</a>
+    <a href="#sources">数据源</a>
+  </nav>
+  <div class="nav-right">
+    <span class="live mono" id="navUpdated"><i></i>同步中</span>
+    <a class="gh" href="https://github.com/xzz81/frontier-ai-jobs" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      <span>Star</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow mono"><span class="pulse"></span>前沿 AI 岗位雷达 · 每日 09:00 官网直采</p>
+      <h1>Every frontier lab’s <em>openings</em>, on one radar.</h1>
+      <p class="lede">基模、具身、AI Agent 与顶尖人才专项。每天汇总 <b id="ledeSources">40+</b> 家公司官网的在招岗位，不收简历、不做中介，每条岗位都直达官方投递页。</p>
+      <div class="stats" id="stats">
+        <div class="stat"><b data-k="jobs">0</b><span>在招岗位</span></div>
+        <div class="stat"><b data-k="intern">0</b><span>实习 / 专项</span></div>
+        <div class="stat"><b data-k="companies">0</b><span>公司</span></div>
+        <div class="stat accent"><b data-k="new_today">0</b><span>今日新增</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#board">开始找岗 <span aria-hidden="true">↓</span></a>
+        <a class="btn ghost" href="#talent">顶尖人才专项</a>
+      </div>
+    </div>
+    <div class="hero-radar">
+      <div class="radar-frame">
+        <canvas id="radar" aria-label="公司雷达图：点按公司筛选岗位"></canvas>
+        <div class="radar-tip" id="radarTip" hidden></div>
+        <div class="radar-corner tl mono">SCAN · <span id="radarAngle">000</span>°</div>
+        <div class="radar-corner tr mono" id="radarCount">— TARGETS</div>
+        <div class="radar-corner bl mono"><i style="--c:var(--lime)"></i>基模 <i style="--c:var(--cyan)"></i>具身</div>
+        <div class="radar-corner br mono">点击公司筛选</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="最新岗位">
+    <div class="ticker-label mono" id="tickerLabel">NEW</div>
+    <div class="ticker-viewport"><div class="ticker-track" id="ticker"></div></div>
+  </div>
+
+  <section class="board" id="board">
+    <div class="section-head">
+      <span class="idx mono">01</span>
+      <div>
+        <h2>Find your next <em>frontier</em>.</h2>
+        <p>按频道、类型、方向和城市筛，筛选条件会写进网址，可以直接发给同学。</p>
+      </div>
+    </div>
+
+    <div class="controls" id="controls">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="filters">
+        <label class="search">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="搜岗位、公司或方向，例如 VLA、RL、推理、Seed" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="selects">
+          <select id="fStage" aria-label="类型"><option value="">全部类型</option></select>
+          <select id="fTrack" aria-label="方向"><option value="">全部方向</option></select>
+          <select id="fCity" aria-label="城市"><option value="">全部城市</option></select>
+          <select id="fCompany" aria-label="公司"><option value="">全部公司</option></select>
+          <button class="chip" id="fIntern" aria-pressed="false">只看实习 / 专项</button>
+          <button class="chip" id="fNew" aria-pressed="false">今日新增</button>
+          <select id="fSort" aria-label="排序">
+            <option value="new">最新收录</option>
+            <option value="posted">最新发布</option>
+            <option value="company">按公司</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="result-bar mono">
+      <span id="resultText">加载中…</span>
+      <span class="result-actions">
+        <button class="link" id="clearBtn" hidden>清空筛选</button>
+        <button class="link" id="shareBtn">复制筛选链接</button>
+      </span>
+    </div>
+
+    <div class="list" id="list" aria-live="polite"></div>
+    <div class="more-wrap"><button class="btn ghost" id="moreBtn" hidden>加载更多</button></div>
+  </section>
+
+  <section class="talent" id="talent">
+    <div class="section-head">
+      <span class="idx mono">02</span>
+      <div>
+        <h2>Top talent <em>programs</em>.</h2>
+        <p>各家顶尖人才专项入口。专项岗位也会被自动识别，归进「顶尖专项」频道。</p>
+      </div>
+      <button class="btn ghost head-cta" id="talentJump">查看专项岗位</button>
+    </div>
+    <div class="talent-grid" id="talentGrid"></div>
+  </section>
+
+  <section class="sources" id="sources">
+    <div class="section-head">
+      <span class="idx mono">03</span>
+      <div>
+        <h2>Straight from the <em>source</em>.</h2>
+        <p>每家公司的在招数和官方招聘入口。</p>
+      </div>
+    </div>
+    <div class="source-grid" id="sourceGrid"></div>
+    <h3 class="sub-head mono">官网直达</h3>
+    <div class="direct" id="directList"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-big">Built in the <em>open</em>.</div>
+  <div class="footer-cols">
+    <p>非官方的公开信息索引：只收录企业官方招聘页公开展示的岗位元数据，不保存岗位描述全文，不收集简历或任何个人信息，不绕过登录或反爬限制。岗位以企业官网为准，版权归各企业所有。收藏只存在你自己的浏览器里。</p>
+    <div class="footer-links">
+      <a href="https://github.com/xzz81/frontier-ai-jobs" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/xzz81/frontier-ai-jobs/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">补充公司</a>
+      <a href="https://github.com/xzz81/frontier-ai-jobs/issues" target="_blank" rel="noopener">反馈 / 下架申请</a>
+      <span class="mono dim" id="footerStatus"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast mono" id="toast" hidden></div>
+<script src="app.js" defer></script>
+</body>
+</html>

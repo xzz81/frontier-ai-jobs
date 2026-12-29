@@ -11,7 +11,7 @@
 </div>
 
 <!-- STATS:START -->
-**2,294** 个在招岗位 · **948** 个实习 / 专项 · **39** 家公司 · 今日新增 **512** · 更新于 2026-12-29 18:09 (UTC+8)
+**2,297** 个在招岗位 · **948** 个实习 / 专项 · **39** 家公司 · 今日新增 **517** · 更新于 2026-12-29 18:24 (UTC+8)
 <!-- STATS:END -->
 
 ## 能做什么
@@ -37,6 +37,8 @@
 | 面壁智能 | 机器人硬件工程实习生 | 日常实习 | 北京 | 多模态 / 生成 | [官网](https://modelbest.jobs.feishu.cn/campus/position/7724576503061727507/detail) |
 | 面壁智能 | 机器人调试工程实习生 | 日常实习 | 北京 | 预训练 / 基座 | [官网](https://modelbest.jobs.feishu.cn/campus/position/7724572262862702884/detail) |
 | 面壁智能 | 具身智能工程实习生 | 日常实习 | 北京 | 后训练 / RL · 数据与评测 | [官网](https://modelbest.jobs.feishu.cn/campus/position/7724569668182673718/detail) |
+| VAST | AI Agent 产品实习生 | 日常实习 | 北京 | 多模态 / 生成 · 数据与评测 | [官网](https://a9ihi0un9c.jobs.feishu.cn/campus/position/7676339778064959753/detail) |
+| 智元机器人 | 多模态拾音算法工程师（交互智能方向） | 顶尖人才专项 | 北京 / 上海 | 机器人系统 / 部署 · VLA / 具身大模型 | [官网](https://agirobot.jobs.feishu.cn/campusrecruitment/position/7662263521712163135/detail) |
 | 腾讯 | 腾讯营销—基于大模型Agent的腾讯电商广告推荐研究 | 顶尖人才专项 | 上海 | AI Agent | [官网](https://join.qq.com/post_detail.html?postid=22025) |
 | 腾讯 | 腾讯营销—多模态大模型与强化学习驱动的广告投放Agent | 顶尖人才专项 | 上海 | 后训练 / RL · 多模态 / 生成 | [官网](https://join.qq.com/post_detail.html?postid=22026) |
 | 腾讯 | 腾讯营销—广告推荐基础大模型 | 顶尖人才专项 | 深圳 | 预训练 / 基座 | [官网](https://join.qq.com/post_detail.html?postid=22029) |
@@ -55,8 +57,6 @@
 | 腾讯 | 微信-统一理解和生成的多模态多语言大模型研究 | 顶尖人才专项 | 上海 | 多模态 / 生成 | [官网](https://join.qq.com/post_detail.html?postid=22152) |
 | 腾讯 | 微信-WeLM多模态大模型Agentic RL研究 | 顶尖人才专项 | 上海 | 多模态 / 生成 · AI Agent | [官网](https://join.qq.com/post_detail.html?postid=22153) |
 | 腾讯 | 微信-多模态感知大模型 | 顶尖人才专项 | 深圳 | 多模态 / 生成 | [官网](https://join.qq.com/post_detail.html?postid=22155) |
-| 腾讯 | 微信-电商多模态大模型研究 | 顶尖人才专项 | 广州 | 多模态 / 生成 | [官网](https://join.qq.com/post_detail.html?postid=22159) |
-| 腾讯 | WXG-微信读书-语音合成大模型研究 | 顶尖人才专项 | 北京 | 多模态 / 生成 | [官网](https://join.qq.com/post_detail.html?postid=22171) |
 <!-- LATEST:END -->
 
 ## 覆盖公司
@@ -64,10 +64,10 @@
 <!-- COMPANIES:START -->
 | 公司 | 频道 | 在招 | 实习 / 专项 |
 |---|---|---:|---:|
-| [智元机器人](https://agirobot.jobs.feishu.cn/index) | 具身 | 367 | 239 |
+| [智元机器人](https://agirobot.jobs.feishu.cn/index) | 具身 | 366 | 238 |
 | [字节跳动](https://jobs.bytedance.com/campus/position) | 基模 / 具身 | 197 | 154 |
 | [腾讯](https://join.qq.com/post.html) | 基模 / 具身 | 190 | 134 |
-| [美团](https://zhaopin.meituan.com/web/campus) | 基模 / 具身 | 144 | 94 |
+| [美团](https://zhaopin.meituan.com/web/campus) | 基模 / 具身 | 147 | 94 |
 | [MiniMax](https://vrfi1sk8a0.jobs.feishu.cn/index) | 基模 | 135 | 55 |
 | [摩尔线程](https://mthreads.zhiye.com/social/jobs) | 基模 | 106 | 28 |
 | [小红书](https://job.xiaohongshu.com/campus/position) | 基模 | 101 | 59 |
@@ -83,7 +83,7 @@
 | [越疆科技](https://dobot.zhiye.com/social/jobs) | 具身 | 40 | 1 |
 | [光轮智能](https://lightwheel.jobs.feishu.cn/index) | 具身 | 36 | 2 |
 | [蔚来](https://nio.jobs.feishu.cn/index) | 具身 | 35 | 1 |
-| [VAST](https://a9ihi0un9c.jobs.feishu.cn/index) | 基模 | 33 | 26 |
+| [VAST](https://a9ihi0un9c.jobs.feishu.cn/index) | 基模 | 34 | 27 |
 | [极佳科技](https://gigaai0118.jobs.feishu.cn/index) | 具身 | 33 | 0 |
 | [千寻智能](https://nwd4iy9rd2s.jobs.feishu.cn/index) | 具身 | 33 | 0 |
 | [无问芯穹](https://infinigence.jobs.feishu.cn/infinigence) | 基模 | 32 | 14 |

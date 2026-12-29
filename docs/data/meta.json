@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T18:09+08:00",
+ "generated_at": "2026-12-29T18:24+08:00",
  "totals": {
-  "jobs": 2294,
+  "jobs": 2297,
   "intern": 948,
-  "talent": 339,
-  "new_today": 512,
+  "talent": 338,
+  "new_today": 517,
   "companies": 39
  },
  "channels": {
-  "basemodel": 1124,
-  "embodied": 1207,
-  "agent": 346,
-  "talent": 339
+  "basemodel": 1128,
+  "embodied": 1206,
+  "agent": 349,
+  "talent": 338
  },
  "companies": [
   {
@@ -22,8 +22,8 @@
    ],
    "home": "https://agirobot.jobs.feishu.cn/index",
    "team": "GO-1 / 优才",
-   "count": 367,
-   "intern": 239
+   "count": 366,
+   "intern": 238
   },
   {
    "slug": "bytedance",
@@ -58,7 +58,7 @@
    ],
    "home": "https://zhaopin.meituan.com/web/campus",
    "team": "LongCat / 北斗计划",
-   "count": 144,
+   "count": 147,
    "intern": 94
   },
   {
@@ -234,8 +234,8 @@
    ],
    "home": "https://a9ihi0un9c.jobs.feishu.cn/index",
    "team": "3D / 世界模型",
-   "count": 33,
-   "intern": 26
+   "count": 34,
+   "intern": 27
   },
   {
    "slug": "gigaai",
